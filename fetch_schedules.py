@@ -21,6 +21,7 @@ import certifi
 import pdfplumber
 import requests
 from cryptography import x509
+from cryptography.exceptions import InvalidSignature
 from cryptography.hazmat.primitives import serialization
 from cryptography.hazmat.primitives.serialization import pkcs7
 from cryptography.x509.oid import AuthorityInformationAccessOID
@@ -73,59 +74,92 @@ def normalize(value):
     return re.sub(r"\s+", " ", str(value or "")).strip()
 
 
-def trust_bundle(folder):
-    """Retrieve the issuing CA and use verified HTTPS."""
-
-    context = ssl._create_unverified_context()
-
-    with socket.create_connection((HOST, 443), timeout=20) as sock:
-        with context.wrap_socket(sock, server_hostname=HOST) as tls:
-            leaf = x509.load_der_x509_certificate(
-                tls.getpeercert(binary_form=True)
-            )
-
-    aia = leaf.extensions.get_extension_for_class(
-        x509.AuthorityInformationAccess
-    ).value
+def issuer_certificate(cert):
+    """Find a certificate that directly signed cert using its CA Issuers links."""
+    try:
+        aia = cert.extensions.get_extension_for_class(
+            x509.AuthorityInformationAccess
+        ).value
+    except x509.ExtensionNotFound:
+        return None
 
     for entry in aia:
         if entry.access_method != AuthorityInformationAccessOID.CA_ISSUERS:
             continue
+        if not isinstance(entry.access_location, x509.UniformResourceIdentifier):
+            continue
 
         url = entry.access_location.value
-
         if urlparse(url).scheme not in ("http", "https"):
             continue
 
         try:
-            response = requests.get(url, timeout=20)
+            response = requests.get(url, timeout=10)
             response.raise_for_status()
             data = response.content
-
             try:
-                certs = [x509.load_der_x509_certificate(data)]
+                candidates = [x509.load_der_x509_certificate(data)]
             except ValueError:
                 try:
-                    certs = [x509.load_pem_x509_certificate(data)]
+                    candidates = [x509.load_pem_x509_certificate(data)]
                 except ValueError:
-                    certs = pkcs7.load_der_pkcs7_certificates(data)
-
-            for cert in certs:
-                if cert.subject == leaf.issuer:
-                    path = Path(folder) / "trust.pem"
-                    path.write_bytes(
-                        Path(certifi.where()).read_bytes()
-                        + b"\n"
-                        + cert.public_bytes(
-                            serialization.Encoding.PEM
-                        )
-                    )
-                    return str(path)
-
+                    candidates = pkcs7.load_der_pkcs7_certificates(data)
         except (requests.RequestException, ValueError):
             continue
 
-    raise RuntimeError("Could not verify CNATRA certificate chain")
+        for issuer in candidates:
+            try:
+                cert.verify_directly_issued_by(issuer)
+            except (InvalidSignature, ValueError, TypeError):
+                continue
+            return issuer
+
+    return None
+
+
+def cnatra_intermediates():
+    # This connection only reads the peer certificate for issuer discovery.
+    # Schedule requests use a separate, fully verified connection.
+    context = ssl._create_unverified_context()
+    with socket.create_connection((HOST, 443), timeout=15) as sock:
+        with context.wrap_socket(sock, server_hostname=HOST) as tls:
+            cert = x509.load_der_x509_certificate(tls.getpeercert(binary_form=True))
+
+    seen = {cert}
+    for _ in range(8):
+        issuer = issuer_certificate(cert)
+        if issuer is None or issuer in seen or issuer.subject == issuer.issuer:
+            return
+        seen.add(issuer)
+        yield issuer
+        cert = issuer
+
+
+def probe_cnatra(verify):
+    # A response of any status means TLS and hostname authentication passed.
+    with requests.get(f"https://{HOST}/", timeout=(15, 20), verify=verify,
+                      stream=True, allow_redirects=False):
+        pass
+
+
+def trust_bundle(folder):
+    """Find and verify a CNATRA trust chain before checking any schedules."""
+    public_bundle = certifi.where()
+    try:
+        probe_cnatra(public_bundle)
+        return public_bundle
+    except requests.exceptions.SSLError:
+        pass
+
+    public_cas = Path(public_bundle).read_bytes()
+    intermediates = b"".join(
+        cert.public_bytes(serialization.Encoding.PEM)
+        for cert in cnatra_intermediates()
+    )
+    path = Path(folder) / "cnatra-trust.pem"
+    path.write_bytes(public_cas + b"\n" + intermediates)
+    probe_cnatra(str(path))
+    return str(path)
 
 
 def regular_squadron(identifier):
