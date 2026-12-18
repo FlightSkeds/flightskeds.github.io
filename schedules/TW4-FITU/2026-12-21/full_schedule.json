@@ -5,11 +5,11 @@
     "wing": "TW4",
     "schedule_date": "2026-12-21",
     "source_url": "https://www.cnatra.navy.mil/scheds/TW4/SQ-TW-4%20FITU/!2026-12-21!TW-4%20FITU!Frontpage.pdf",
-    "retrieved_at": "2026-12-18T19:00:43.353898+00:00",
+    "retrieved_at": "2026-12-18T20:50:37.584812+00:00",
     "pages_read": 2,
     "table_count": 4,
-    "text_record_count": 44,
-    "pdf_sha256": "9411406f65b893070b593a8a9097061573218b7e08df1ba606b8ad946130c852"
+    "text_record_count": 45,
+    "pdf_sha256": "e8ffc957bc96f1edbb03324c246217b97870b1891ea13e12d1eccc495d01307a"
   },
   "pages": [
     {
@@ -18,7 +18,7 @@
     },
     {
       "page": 2,
-      "text": "Simulator (Sim Event) Schedule\nLINE BRIEF SCHD SIDE # INSTRUCTOR STUDENT TYPE ACTUAL TIME I/C REASON REMARKS\nNUM TIME T/O EVENT\n1 0810 0840 Gibney, William BARNES, Daniel FAM6101 0.0\n2 0810 0840 OFT 5C Castle, Ace Wright, Laura# I3101 0.0 1/2\n3 0900 1000 OFT-2 Olsen, Erik Brophy, Jake NAT3203 0.0\nSchwarz, Brent RFW2202\n4 0930 1000 OFT 5C Schlesinger, David King, George# Q3201 0.0 1/2\n5 1050 1120 OFT 5C Davis, Aaron Wright, Laura# I3102 0.0 2/2\n6 1210 1240 OFT 3C Carpenter, Klinton King, George# Q3202 0.0 2/2\nGround Events\nTime Event Location Person Instructor Remarks\nFAM0\n0600-0700 FAM 0 O'Malley, Stephen Fendl, Matthew# CONTACT IP FOR\nLOCATION/TIME\nFLIGHT\n1145-1800 Flight (VT-35) Strom, Corey 1145 Brief-1400 T/O-1800\nLand"
+      "text": "10 A40 (F) 3 1500 1645 1821 Hansen-CTR, Adam Johnson, Michael I4103 1.6/0.0 T-6 SNG\nSimulator (Sim Event) Schedule\nLINE BRIEF SCHD SIDE # INSTRUCTOR STUDENT TYPE ACTUAL TIME I/C REASON REMARKS\nNUM TIME T/O EVENT\n1 0810 0840 Bay 6 Gibney, William BARNES, Daniel FAM6101 0.0 VTD\n2 0810 0840 OFT 5C Castle, Ace Wright, Laura# I3101 0.0 1/2\n3 0930 1000 OFT-2 Olsen, Erik Brophy, Jake NAT3202 0.0\nSchwarz, Brent RFW2202\n4 0930 1000 OFT 5C Schlesinger, David King, George# Q3201 0.0 1/2\n5 1050 1120 OFT 5C Davis, Aaron Wright, Laura# I3102 0.0 2/2\n6 1210 1240 OFT 3C Carpenter, Klinton King, George# Q3202 0.0 2/2\nGround Events\nTime Event Location Person Instructor Remarks\nFAM0\n0600-0700 FAM 0 O'Malley, Stephen Fendl, Matthew CONTACT IP FOR\nLOCATION/TIME\nFLIGHT\n1145-1800 Flight (VT-35) Strom, Corey 1145 Brief-1400 T/O-1800\nLand"
     }
   ],
   "tables": [
@@ -228,91 +228,96 @@
     {
       "page": 2,
       "line_number": 1,
-      "text": "Simulator (Sim Event) Schedule"
+      "text": "10 A40 (F) 3 1500 1645 1821 Hansen-CTR, Adam Johnson, Michael I4103 1.6/0.0 T-6 SNG"
     },
     {
       "page": 2,
       "line_number": 2,
-      "text": "LINE BRIEF SCHD SIDE # INSTRUCTOR STUDENT TYPE ACTUAL TIME I/C REASON REMARKS"
+      "text": "Simulator (Sim Event) Schedule"
     },
     {
       "page": 2,
       "line_number": 3,
-      "text": "NUM TIME T/O EVENT"
+      "text": "LINE BRIEF SCHD SIDE # INSTRUCTOR STUDENT TYPE ACTUAL TIME I/C REASON REMARKS"
     },
     {
       "page": 2,
       "line_number": 4,
-      "text": "1 0810 0840 Gibney, William BARNES, Daniel FAM6101 0.0"
+      "text": "NUM TIME T/O EVENT"
     },
     {
       "page": 2,
       "line_number": 5,
-      "text": "2 0810 0840 OFT 5C Castle, Ace Wright, Laura# I3101 0.0 1/2"
+      "text": "1 0810 0840 Bay 6 Gibney, William BARNES, Daniel FAM6101 0.0 VTD"
     },
     {
       "page": 2,
       "line_number": 6,
-      "text": "3 0900 1000 OFT-2 Olsen, Erik Brophy, Jake NAT3203 0.0"
+      "text": "2 0810 0840 OFT 5C Castle, Ace Wright, Laura# I3101 0.0 1/2"
     },
     {
       "page": 2,
       "line_number": 7,
-      "text": "Schwarz, Brent RFW2202"
+      "text": "3 0930 1000 OFT-2 Olsen, Erik Brophy, Jake NAT3202 0.0"
     },
     {
       "page": 2,
       "line_number": 8,
-      "text": "4 0930 1000 OFT 5C Schlesinger, David King, George# Q3201 0.0 1/2"
+      "text": "Schwarz, Brent RFW2202"
     },
     {
       "page": 2,
       "line_number": 9,
-      "text": "5 1050 1120 OFT 5C Davis, Aaron Wright, Laura# I3102 0.0 2/2"
+      "text": "4 0930 1000 OFT 5C Schlesinger, David King, George# Q3201 0.0 1/2"
     },
     {
       "page": 2,
       "line_number": 10,
-      "text": "6 1210 1240 OFT 3C Carpenter, Klinton King, George# Q3202 0.0 2/2"
+      "text": "5 1050 1120 OFT 5C Davis, Aaron Wright, Laura# I3102 0.0 2/2"
     },
     {
       "page": 2,
       "line_number": 11,
-      "text": "Ground Events"
+      "text": "6 1210 1240 OFT 3C Carpenter, Klinton King, George# Q3202 0.0 2/2"
     },
     {
       "page": 2,
       "line_number": 12,
-      "text": "Time Event Location Person Instructor Remarks"
+      "text": "Ground Events"
     },
     {
       "page": 2,
       "line_number": 13,
-      "text": "FAM0"
+      "text": "Time Event Location Person Instructor Remarks"
     },
     {
       "page": 2,
       "line_number": 14,
-      "text": "0600-0700 FAM 0 O'Malley, Stephen Fendl, Matthew# CONTACT IP FOR"
+      "text": "FAM0"
     },
     {
       "page": 2,
       "line_number": 15,
-      "text": "LOCATION/TIME"
+      "text": "0600-0700 FAM 0 O'Malley, Stephen Fendl, Matthew CONTACT IP FOR"
     },
     {
       "page": 2,
       "line_number": 16,
-      "text": "FLIGHT"
+      "text": "LOCATION/TIME"
     },
     {
       "page": 2,
       "line_number": 17,
-      "text": "1145-1800 Flight (VT-35) Strom, Corey 1145 Brief-1400 T/O-1800"
+      "text": "FLIGHT"
     },
     {
       "page": 2,
       "line_number": 18,
+      "text": "1145-1800 Flight (VT-35) Strom, Corey 1145 Brief-1400 T/O-1800"
+    },
+    {
+      "page": 2,
+      "line_number": 19,
       "text": "Land"
     }
   ],
@@ -639,6 +644,41 @@
         "solo": false
       },
       {
+        "section": "Flight",
+        "code": "I4103",
+        "start": "1645",
+        "end": "1821",
+        "land": "1821",
+        "brief": "1500",
+        "formation": "",
+        "crew": [
+          {
+            "last": "HANSEN-CTR",
+            "first": "ADAM",
+            "full": "HANSEN-CTR, ADAM"
+          },
+          {
+            "last": "JOHNSON",
+            "first": "MICHAEL",
+            "full": "JOHNSON, MICHAEL"
+          }
+        ],
+        "instructors": [
+          "HANSEN-CTR, ADAM"
+        ],
+        "students": [
+          "JOHNSON, MICHAEL"
+        ],
+        "page": 2,
+        "line": "10",
+        "raw": "10 \u00b7 A40 (F) 3 \u00b7 1500 \u00b7 1645 \u00b7 1821 \u00b7 Hansen-CTR, Adam Simulator (Sim \u00b7 Johnson, Michael Event) Schedule \u00b7 I4103 \u00b7 1.6/0.0 \u00b7 T-6 SNG",
+        "role": "I4103",
+        "remarks": "T-6 SNG",
+        "duration": "1.6/0.0",
+        "device": "",
+        "solo": false
+      },
+      {
         "section": "Simulator",
         "code": "FAM6101",
         "start": "0840",
@@ -666,9 +706,9 @@
         ],
         "page": 2,
         "line": "1",
-        "raw": "1 \u00b7 0810 \u00b7 0840 \u00b7 Gibney, William \u00b7 BARNES, Daniel \u00b7 FAM6101 \u00b7 0.0",
+        "raw": "1 \u00b7 0810 \u00b7 0840 \u00b7 Bay 6 \u00b7 Gibney, William \u00b7 BARNES, Daniel \u00b7 FAM6101 \u00b7 0.0 \u00b7 VTD",
         "role": "FAM6101",
-        "remarks": "",
+        "remarks": "VTD",
         "duration": "0.0",
         "device": "",
         "solo": false
@@ -710,11 +750,11 @@
       },
       {
         "section": "Simulator",
-        "code": "NAT3203 RFW2202",
+        "code": "NAT3202 RFW2202",
         "start": "1000",
         "end": "",
         "land": "",
-        "brief": "0900",
+        "brief": "0930",
         "formation": "",
         "crew": [
           {
@@ -742,8 +782,8 @@
         ],
         "page": 2,
         "line": "3",
-        "raw": "3 \u00b7 0900 \u00b7 1000 \u00b7 OFT-2 \u00b7 Olsen, Erik \u00b7 Brophy, Jake Schwarz, Brent \u00b7 NAT3203 RFW2202 \u00b7 0.0",
-        "role": "NAT3203 RFW2202",
+        "raw": "3 \u00b7 0930 \u00b7 1000 \u00b7 OFT-2 \u00b7 Olsen, Erik \u00b7 Brophy, Jake Schwarz, Brent \u00b7 NAT3202 RFW2202 \u00b7 0.0",
+        "role": "NAT3202 RFW2202",
         "remarks": "",
         "duration": "0.0",
         "device": "",
@@ -880,7 +920,7 @@
         "students": [],
         "page": 2,
         "line": "",
-        "raw": "0600-0700 \u00b7 FAM 0 \u00b7 O'Malley, Stephen \u00b7 Fendl, Matthew# \u00b7 CONTACT IP FOR LOCATION/TIME",
+        "raw": "0600-0700 \u00b7 FAM 0 \u00b7 O'Malley, Stephen \u00b7 Fendl, Matthew \u00b7 CONTACT IP FOR LOCATION/TIME",
         "role": "FAM 0",
         "remarks": "CONTACT IP FOR LOCATION/TIME",
         "duration": "",
