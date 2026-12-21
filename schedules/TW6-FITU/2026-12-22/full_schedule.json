@@ -1,0 +1,216 @@
+{
+  "metadata": {
+    "schedule_id": "TW6-FITU",
+    "schedule_name": "TW-6 FITU",
+    "wing": "TW6",
+    "schedule_date": "2026-12-22",
+    "source_url": "https://www.cnatra.navy.mil/scheds/TW6/SQ-TW-6%20FITU/!2026-12-22!TW-6%20FITU!Frontpage.pdf",
+    "retrieved_at": "2026-12-21T19:10:34.402593+00:00",
+    "pages_read": 1,
+    "table_count": 2,
+    "text_record_count": 15,
+    "pdf_sha256": "b01aa1b6446523d514964a8ddd95a6430974cec6eb2e1f11822a8b24d71e19c9"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "text": "CTW-6 FITU\nCDR Daniel L. Pope NAS PENSACOLA, FL\nFITU OIC\nTuesday, 22-Dec-2026\nSUNRISE: 0642 MOONRISE: 1524 % ILLUM: 95% JULIAN DATE: 6356\nSUNSET: 1654 MOONSET: 0513\nTOTAL FLY EVENTS: 0 TOTAL FLY HRS: 0.0 SYL FLY EVENTS: SYL FLY HRS:\nTOTAL SIM EVENTS: 2 TOTAL SIM HRS: 3.0 SYL SIM EVENTS: 2 SYL SIM HRS: 3.0\nComments:\n0800-1600 \u2013 AIRFIELD HOURS\nSimulator (Sim Event) Schedule\nBRIEF T/O LAND SIM/DEVICE INSTRUCTOR STUDENT EVENT SIM HRS REMARKS\n1030 1100 1230 OFT-6P DUKE, JOSHUA FULMER, ZACHARY NA3102 1.5\n1200 1230 1400 OFT-6P DEWITZ, NATHANIEL CLEVELAND, JONATHAN FAM3101 1.5\nNo Flights or Ground Events Scheduled"
+    }
+  ],
+  "tables": [
+    {
+      "page": 1,
+      "table_number": 1,
+      "rows": [
+        [
+          "",
+          "CTW-6 FITU",
+          ""
+        ],
+        [
+          "CDR Daniel L. Pope",
+          "NAS PENSACOLA, FL",
+          ""
+        ],
+        [
+          "FITU OIC",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "table_number": 2,
+      "rows": [
+        [
+          "BRIEF",
+          "T/O",
+          "LAND",
+          "SIM/DEVICE",
+          "INSTRUCTOR",
+          "STUDENT",
+          "EVENT",
+          "SIM HRS",
+          "REMARKS"
+        ]
+      ]
+    }
+  ],
+  "records": [
+    {
+      "page": 1,
+      "line_number": 1,
+      "text": "CTW-6 FITU"
+    },
+    {
+      "page": 1,
+      "line_number": 2,
+      "text": "CDR Daniel L. Pope NAS PENSACOLA, FL"
+    },
+    {
+      "page": 1,
+      "line_number": 3,
+      "text": "FITU OIC"
+    },
+    {
+      "page": 1,
+      "line_number": 4,
+      "text": "Tuesday, 22-Dec-2026"
+    },
+    {
+      "page": 1,
+      "line_number": 5,
+      "text": "SUNRISE: 0642 MOONRISE: 1524 % ILLUM: 95% JULIAN DATE: 6356"
+    },
+    {
+      "page": 1,
+      "line_number": 6,
+      "text": "SUNSET: 1654 MOONSET: 0513"
+    },
+    {
+      "page": 1,
+      "line_number": 7,
+      "text": "TOTAL FLY EVENTS: 0 TOTAL FLY HRS: 0.0 SYL FLY EVENTS: SYL FLY HRS:"
+    },
+    {
+      "page": 1,
+      "line_number": 8,
+      "text": "TOTAL SIM EVENTS: 2 TOTAL SIM HRS: 3.0 SYL SIM EVENTS: 2 SYL SIM HRS: 3.0"
+    },
+    {
+      "page": 1,
+      "line_number": 9,
+      "text": "Comments:"
+    },
+    {
+      "page": 1,
+      "line_number": 10,
+      "text": "0800-1600 \u2013 AIRFIELD HOURS"
+    },
+    {
+      "page": 1,
+      "line_number": 11,
+      "text": "Simulator (Sim Event) Schedule"
+    },
+    {
+      "page": 1,
+      "line_number": 12,
+      "text": "BRIEF T/O LAND SIM/DEVICE INSTRUCTOR STUDENT EVENT SIM HRS REMARKS"
+    },
+    {
+      "page": 1,
+      "line_number": 13,
+      "text": "1030 1100 1230 OFT-6P DUKE, JOSHUA FULMER, ZACHARY NA3102 1.5"
+    },
+    {
+      "page": 1,
+      "line_number": 14,
+      "text": "1200 1230 1400 OFT-6P DEWITZ, NATHANIEL CLEVELAND, JONATHAN FAM3101 1.5"
+    },
+    {
+      "page": 1,
+      "line_number": 15,
+      "text": "No Flights or Ground Events Scheduled"
+    }
+  ],
+  "assignments": {
+    "version": 1,
+    "parser_revision": 3,
+    "complete": true,
+    "unreadable": false,
+    "uncertain": "",
+    "events": [
+      {
+        "section": "Simulator",
+        "code": "NA3102",
+        "start": "1100",
+        "end": "1230",
+        "land": "1230",
+        "brief": "1030",
+        "formation": "",
+        "crew": [
+          {
+            "last": "DUKE",
+            "first": "JOSHUA",
+            "full": "DUKE, JOSHUA"
+          },
+          {
+            "last": "FULMER",
+            "first": "ZACHARY",
+            "full": "FULMER, ZACHARY"
+          }
+        ],
+        "instructors": [
+          "DUKE, JOSHUA"
+        ],
+        "students": [
+          "FULMER, ZACHARY"
+        ],
+        "page": 1,
+        "line": "",
+        "raw": "1030 \u00b7 1100 \u00b7 1230 \u00b7 OFT-6P \u00b7 DUKE, JOSHUA \u00b7 FULMER, ZACHARY \u00b7 NA3102 \u00b7 1.5",
+        "role": "NA3102",
+        "remarks": "",
+        "duration": "1.5",
+        "device": "OFT-6P",
+        "solo": false
+      },
+      {
+        "section": "Simulator",
+        "code": "FAM3101",
+        "start": "1230",
+        "end": "1400",
+        "land": "1400",
+        "brief": "1200",
+        "formation": "",
+        "crew": [
+          {
+            "last": "DEWITZ",
+            "first": "NATHANIEL",
+            "full": "DEWITZ, NATHANIEL"
+          },
+          {
+            "last": "CLEVELAND",
+            "first": "JONATHAN",
+            "full": "CLEVELAND, JONATHAN"
+          }
+        ],
+        "instructors": [
+          "DEWITZ, NATHANIEL"
+        ],
+        "students": [
+          "CLEVELAND, JONATHAN"
+        ],
+        "page": 1,
+        "line": "",
+        "raw": "1200 No Flights \u00b7 1230 or Ground \u00b7 1400 Events \u00b7 OFT-6P Scheduled \u00b7 DEWITZ, NATHANIEL \u00b7 CLEVELAND, JONATHAN \u00b7 FAM3101 \u00b7 1.5",
+        "role": "FAM3101",
+        "remarks": "",
+        "duration": "1.5",
+        "device": "OFT-6P Scheduled",
+        "solo": false
+      }
+    ]
+  }
+}
