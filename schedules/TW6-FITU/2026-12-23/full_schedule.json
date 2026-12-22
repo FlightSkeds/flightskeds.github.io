@@ -1,0 +1,171 @@
+{
+  "metadata": {
+    "schedule_id": "TW6-FITU",
+    "schedule_name": "TW-6 FITU",
+    "wing": "TW6",
+    "schedule_date": "2026-12-23",
+    "source_url": "https://www.cnatra.navy.mil/scheds/TW6/SQ-TW-6%20FITU/!2026-12-23!TW-6%20FITU!Frontpage.pdf",
+    "retrieved_at": "2026-12-22T17:00:49.744529+00:00",
+    "pages_read": 1,
+    "table_count": 2,
+    "text_record_count": 13,
+    "pdf_sha256": "64312fd9ba775c7129c296dd78dd338b3959c9cbc27cb8dfdf6202a39ea617ce"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "text": "CTW-6 FITU\nCDR Daniel L. Pope NAS PENSACOLA, FL\nFITU OIC FITU AOIC\nWednesday, 23-Dec-2026\nSUNRISE: 0643 MOONRISE: 1631 % ILLUM: 99% JULIAN DATE: 6357\nSUNSET: 1654 MOONSET: 0624\nTOTAL FLY EVENTS: 0 TOTAL FLY HRS: 0.0 SYL FLY EVENTS: SYL FLY HRS:\nTOTAL SIM EVENTS: 1 TOTAL SIM HRS: 1.5 SYL SIM EVENTS: 1 SYL SIM HRS: 1.5\nComments:\nNo Flights or Ground Events Scheduled\nSimulator (Sim Event) Schedule\nBRIEF T/O LAND SIM/DEVICE INSTRUCTOR STUDENT EVENT SIM HRS REMARKS\n0900 0930 1100 OFT-7P SUMNER, MATTHEW FULMER, ZACHARY NA3103 1.5"
+    }
+  ],
+  "tables": [
+    {
+      "page": 1,
+      "table_number": 1,
+      "rows": [
+        [
+          "",
+          "CTW-6 FITU",
+          ""
+        ],
+        [
+          "CDR Daniel L. Pope",
+          "NAS PENSACOLA, FL",
+          ""
+        ],
+        [
+          "FITU OIC",
+          "",
+          "FITU AOIC"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "table_number": 2,
+      "rows": [
+        [
+          "BRIEF",
+          "T/O",
+          "LAND",
+          "SIM/DEVICE",
+          "INSTRUCTOR",
+          "STUDENT",
+          "EVENT",
+          "SIM HRS",
+          "REMARKS"
+        ]
+      ]
+    }
+  ],
+  "records": [
+    {
+      "page": 1,
+      "line_number": 1,
+      "text": "CTW-6 FITU"
+    },
+    {
+      "page": 1,
+      "line_number": 2,
+      "text": "CDR Daniel L. Pope NAS PENSACOLA, FL"
+    },
+    {
+      "page": 1,
+      "line_number": 3,
+      "text": "FITU OIC FITU AOIC"
+    },
+    {
+      "page": 1,
+      "line_number": 4,
+      "text": "Wednesday, 23-Dec-2026"
+    },
+    {
+      "page": 1,
+      "line_number": 5,
+      "text": "SUNRISE: 0643 MOONRISE: 1631 % ILLUM: 99% JULIAN DATE: 6357"
+    },
+    {
+      "page": 1,
+      "line_number": 6,
+      "text": "SUNSET: 1654 MOONSET: 0624"
+    },
+    {
+      "page": 1,
+      "line_number": 7,
+      "text": "TOTAL FLY EVENTS: 0 TOTAL FLY HRS: 0.0 SYL FLY EVENTS: SYL FLY HRS:"
+    },
+    {
+      "page": 1,
+      "line_number": 8,
+      "text": "TOTAL SIM EVENTS: 1 TOTAL SIM HRS: 1.5 SYL SIM EVENTS: 1 SYL SIM HRS: 1.5"
+    },
+    {
+      "page": 1,
+      "line_number": 9,
+      "text": "Comments:"
+    },
+    {
+      "page": 1,
+      "line_number": 10,
+      "text": "No Flights or Ground Events Scheduled"
+    },
+    {
+      "page": 1,
+      "line_number": 11,
+      "text": "Simulator (Sim Event) Schedule"
+    },
+    {
+      "page": 1,
+      "line_number": 12,
+      "text": "BRIEF T/O LAND SIM/DEVICE INSTRUCTOR STUDENT EVENT SIM HRS REMARKS"
+    },
+    {
+      "page": 1,
+      "line_number": 13,
+      "text": "0900 0930 1100 OFT-7P SUMNER, MATTHEW FULMER, ZACHARY NA3103 1.5"
+    }
+  ],
+  "assignments": {
+    "version": 1,
+    "parser_revision": 3,
+    "complete": true,
+    "unreadable": false,
+    "uncertain": "",
+    "events": [
+      {
+        "section": "Simulator",
+        "code": "NA3103",
+        "start": "0930",
+        "end": "1100",
+        "land": "1100",
+        "brief": "0900",
+        "formation": "",
+        "crew": [
+          {
+            "last": "SUMNER",
+            "first": "MATTHEW",
+            "full": "SUMNER, MATTHEW"
+          },
+          {
+            "last": "FULMER",
+            "first": "ZACHARY",
+            "full": "FULMER, ZACHARY"
+          }
+        ],
+        "instructors": [
+          "SUMNER, MATTHEW"
+        ],
+        "students": [
+          "FULMER, ZACHARY"
+        ],
+        "page": 1,
+        "line": "",
+        "raw": "0900 \u00b7 0930 \u00b7 1100 \u00b7 OFT-7P \u00b7 SUMNER, MATTHEW \u00b7 FULMER, ZACHARY \u00b7 NA3103 \u00b7 1.5",
+        "role": "NA3103",
+        "remarks": "",
+        "duration": "1.5",
+        "device": "OFT-7P",
+        "solo": false
+      }
+    ]
+  }
+}
