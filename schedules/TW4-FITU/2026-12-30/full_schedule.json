@@ -1,0 +1,699 @@
+{
+  "metadata": {
+    "schedule_id": "TW4-FITU",
+    "schedule_name": "TW-4 FITU",
+    "wing": "TW4",
+    "schedule_date": "2026-12-30",
+    "source_url": "https://www.cnatra.navy.mil/scheds/TW4/SQ-TW-4%20FITU/!2026-12-30!TW-4%20FITU!Frontpage.pdf",
+    "retrieved_at": "2026-12-23T18:00:55.151288+00:00",
+    "pages_read": 2,
+    "table_count": 4,
+    "text_record_count": 33,
+    "pdf_sha256": "1013d072b3b060ed30c203085c37c2d8daedd4188c0b725e29dd219ef2230e0d"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "text": "CTW-4 FITU\nCDR Craig Johnson NAS CORPUS CHRISTI, TEXAS CDR Bradley Albachten\nOIC AOIC\nWednesday, 30-Dec-2026\nSUNRISE: 0719 MOONRISE: 0005 % ILLUM: 56% JULIAN DATE: 6364\nSUNSET: 1744 MOONSET: 1203\nDUTY/WATCH : CDO Royer\nFIELD CLOSED 0900-1000\nFlight (Flight Event) Schedule\nLINE LINE# BRIEF SCHD SCHED INSTRUCTOR STUDENT TYPE SCHD/ACT REMARKS\nNUM TIME T/O LAND EVENT FLT TIME\n1 1A 0800 1000 1230 Fritz, James# Brophy, Jake# NAT4201 2.5/0.0 T-54 O/I\n2 B74 (F) 1 0830 1015 1151 Mount, Monte, Christopher# I4290 1.6/0.0 T-6 O/I\nChristopher#\n3 B83 (F) 1 0900 1045 1221 Atherton, Timothy# MILLER, ZACHARY# C4203 1.6/0.0 T-6 O/I\n4 4A 1100 1300 1500 Strom, Corey# Lane, Joshua# EP4203 2.0/0.0 T-54 O/I\n5 1B 1330 1400 1630 Fritz, James# Brophy, Jake# NAT4202 2.5/0.0 T-54 RTN\n6 B74 (F) 2 1230 1415 1551 Mount, Monte, Christopher# Q4490 1.6/0.0 T-6 O/I RTN\nChristopher#\n7 B83 (F) 2 1300 1445 1621 Atherton, Timothy# MILLER, ZACHARY# C4204 1.6/0.0 T-6 O/I RTN\n8 4B 1430 1630 1830 Strom, Corey# Lane, Joshua# EP4204 2.0/0.0 T-54 RTN"
+    },
+    {
+      "page": 2,
+      "text": "Simulator (Sim Event) Schedule\nLINE BRIEF SCHD SIDE # INSTRUCTOR STUDENT TYPE ACTUAL TIME I/C REASON REMARKS\nNUM TIME T/O EVENT\n1 0810 0840 OFT 4C Schlesinger, David Betts, Logan# Q3103 0.0 1/2\n2 0810 0840 OFT 1C Sloyer, David Tucker, Caitlin Q2104 0.0\n3 0930 1000 UTD-2 Schwerdtfeger, Schroeder, Karl NAT3103 0.0\nHenry Lewis, John NAT3103\n4 1050 1120 OFT 1C VOLCANSEK, Betts, Logan# Q3201 0.0 2/2\nFREDERICK\nGround Events\nTime Event Location Person Instructor Remarks\nNo Ground Events Scheduled"
+    }
+  ],
+  "tables": [
+    {
+      "page": 1,
+      "table_number": 1,
+      "rows": [
+        [
+          "",
+          "CTW-4 FITU",
+          ""
+        ],
+        [
+          "CDR Craig Johnson",
+          "NAS CORPUS CHRISTI, TEXAS",
+          "CDR Bradley Albachten"
+        ],
+        [
+          "OIC",
+          "",
+          "AOIC"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "table_number": 2,
+      "rows": [
+        [
+          "LINE NUM",
+          "LINE#",
+          "BRIEF TIME",
+          "SCHD T/O",
+          "SCHED LAND",
+          "INSTRUCTOR",
+          "STUDENT",
+          "TYPE EVENT",
+          "SCHD/ACT FLT TIME",
+          "REMARKS"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "table_number": 1,
+      "rows": [
+        [
+          "LINE NUM",
+          "BRIEF TIME",
+          "SCHD T/O",
+          "SIDE #",
+          "INSTRUCTOR",
+          "STUDENT",
+          "TYPE EVENT",
+          "ACTUAL TIME",
+          "I/C REASON",
+          "REMARKS"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "table_number": 2,
+      "rows": [
+        [
+          "Time",
+          "Event",
+          "Location",
+          "Person",
+          "Instructor",
+          "Remarks"
+        ]
+      ]
+    }
+  ],
+  "records": [
+    {
+      "page": 1,
+      "line_number": 1,
+      "text": "CTW-4 FITU"
+    },
+    {
+      "page": 1,
+      "line_number": 2,
+      "text": "CDR Craig Johnson NAS CORPUS CHRISTI, TEXAS CDR Bradley Albachten"
+    },
+    {
+      "page": 1,
+      "line_number": 3,
+      "text": "OIC AOIC"
+    },
+    {
+      "page": 1,
+      "line_number": 4,
+      "text": "Wednesday, 30-Dec-2026"
+    },
+    {
+      "page": 1,
+      "line_number": 5,
+      "text": "SUNRISE: 0719 MOONRISE: 0005 % ILLUM: 56% JULIAN DATE: 6364"
+    },
+    {
+      "page": 1,
+      "line_number": 6,
+      "text": "SUNSET: 1744 MOONSET: 1203"
+    },
+    {
+      "page": 1,
+      "line_number": 7,
+      "text": "DUTY/WATCH : CDO Royer"
+    },
+    {
+      "page": 1,
+      "line_number": 8,
+      "text": "FIELD CLOSED 0900-1000"
+    },
+    {
+      "page": 1,
+      "line_number": 9,
+      "text": "Flight (Flight Event) Schedule"
+    },
+    {
+      "page": 1,
+      "line_number": 10,
+      "text": "LINE LINE# BRIEF SCHD SCHED INSTRUCTOR STUDENT TYPE SCHD/ACT REMARKS"
+    },
+    {
+      "page": 1,
+      "line_number": 11,
+      "text": "NUM TIME T/O LAND EVENT FLT TIME"
+    },
+    {
+      "page": 1,
+      "line_number": 12,
+      "text": "1 1A 0800 1000 1230 Fritz, James# Brophy, Jake# NAT4201 2.5/0.0 T-54 O/I"
+    },
+    {
+      "page": 1,
+      "line_number": 13,
+      "text": "2 B74 (F) 1 0830 1015 1151 Mount, Monte, Christopher# I4290 1.6/0.0 T-6 O/I"
+    },
+    {
+      "page": 1,
+      "line_number": 14,
+      "text": "Christopher#"
+    },
+    {
+      "page": 1,
+      "line_number": 15,
+      "text": "3 B83 (F) 1 0900 1045 1221 Atherton, Timothy# MILLER, ZACHARY# C4203 1.6/0.0 T-6 O/I"
+    },
+    {
+      "page": 1,
+      "line_number": 16,
+      "text": "4 4A 1100 1300 1500 Strom, Corey# Lane, Joshua# EP4203 2.0/0.0 T-54 O/I"
+    },
+    {
+      "page": 1,
+      "line_number": 17,
+      "text": "5 1B 1330 1400 1630 Fritz, James# Brophy, Jake# NAT4202 2.5/0.0 T-54 RTN"
+    },
+    {
+      "page": 1,
+      "line_number": 18,
+      "text": "6 B74 (F) 2 1230 1415 1551 Mount, Monte, Christopher# Q4490 1.6/0.0 T-6 O/I RTN"
+    },
+    {
+      "page": 1,
+      "line_number": 19,
+      "text": "Christopher#"
+    },
+    {
+      "page": 1,
+      "line_number": 20,
+      "text": "7 B83 (F) 2 1300 1445 1621 Atherton, Timothy# MILLER, ZACHARY# C4204 1.6/0.0 T-6 O/I RTN"
+    },
+    {
+      "page": 1,
+      "line_number": 21,
+      "text": "8 4B 1430 1630 1830 Strom, Corey# Lane, Joshua# EP4204 2.0/0.0 T-54 RTN"
+    },
+    {
+      "page": 2,
+      "line_number": 1,
+      "text": "Simulator (Sim Event) Schedule"
+    },
+    {
+      "page": 2,
+      "line_number": 2,
+      "text": "LINE BRIEF SCHD SIDE # INSTRUCTOR STUDENT TYPE ACTUAL TIME I/C REASON REMARKS"
+    },
+    {
+      "page": 2,
+      "line_number": 3,
+      "text": "NUM TIME T/O EVENT"
+    },
+    {
+      "page": 2,
+      "line_number": 4,
+      "text": "1 0810 0840 OFT 4C Schlesinger, David Betts, Logan# Q3103 0.0 1/2"
+    },
+    {
+      "page": 2,
+      "line_number": 5,
+      "text": "2 0810 0840 OFT 1C Sloyer, David Tucker, Caitlin Q2104 0.0"
+    },
+    {
+      "page": 2,
+      "line_number": 6,
+      "text": "3 0930 1000 UTD-2 Schwerdtfeger, Schroeder, Karl NAT3103 0.0"
+    },
+    {
+      "page": 2,
+      "line_number": 7,
+      "text": "Henry Lewis, John NAT3103"
+    },
+    {
+      "page": 2,
+      "line_number": 8,
+      "text": "4 1050 1120 OFT 1C VOLCANSEK, Betts, Logan# Q3201 0.0 2/2"
+    },
+    {
+      "page": 2,
+      "line_number": 9,
+      "text": "FREDERICK"
+    },
+    {
+      "page": 2,
+      "line_number": 10,
+      "text": "Ground Events"
+    },
+    {
+      "page": 2,
+      "line_number": 11,
+      "text": "Time Event Location Person Instructor Remarks"
+    },
+    {
+      "page": 2,
+      "line_number": 12,
+      "text": "No Ground Events Scheduled"
+    }
+  ],
+  "assignments": {
+    "version": 1,
+    "parser_revision": 3,
+    "complete": false,
+    "unreadable": false,
+    "uncertain": "",
+    "events": [
+      {
+        "section": "Flight",
+        "code": "NAT4201",
+        "start": "1000",
+        "end": "1230",
+        "land": "1230",
+        "brief": "0800",
+        "formation": "",
+        "crew": [
+          {
+            "last": "FRITZ",
+            "first": "JAMES",
+            "full": "FRITZ, JAMES"
+          },
+          {
+            "last": "BROPHY",
+            "first": "JAKE",
+            "full": "BROPHY, JAKE"
+          }
+        ],
+        "instructors": [
+          "FRITZ, JAMES"
+        ],
+        "students": [
+          "BROPHY, JAKE"
+        ],
+        "page": 1,
+        "line": "1",
+        "raw": "1 \u00b7 1A \u00b7 0800 \u00b7 1000 \u00b7 1230 \u00b7 Fritz, James# \u00b7 Brophy, Jake# \u00b7 NAT4201 \u00b7 2.5/0.0 \u00b7 T-54 O/I",
+        "role": "NAT4201",
+        "remarks": "T-54 O/I",
+        "duration": "2.5/0.0",
+        "device": "",
+        "solo": false
+      },
+      {
+        "section": "Flight",
+        "code": "I4290",
+        "start": "1015",
+        "end": "1151",
+        "land": "1151",
+        "brief": "0830",
+        "formation": "",
+        "crew": [
+          {
+            "last": "MOUNT",
+            "first": "CHRISTOPHER",
+            "full": "MOUNT, CHRISTOPHER"
+          },
+          {
+            "last": "MONTE",
+            "first": "CHRISTOPHER",
+            "full": "MONTE, CHRISTOPHER"
+          }
+        ],
+        "instructors": [
+          "MOUNT, CHRISTOPHER"
+        ],
+        "students": [
+          "MONTE, CHRISTOPHER"
+        ],
+        "page": 1,
+        "line": "2",
+        "raw": "2 \u00b7 B74 (F) 1 \u00b7 0830 \u00b7 1015 \u00b7 1151 \u00b7 Mount, Christopher# \u00b7 Monte, Christopher# \u00b7 I4290 \u00b7 1.6/0.0 \u00b7 T-6 O/I",
+        "role": "I4290",
+        "remarks": "T-6 O/I",
+        "duration": "1.6/0.0",
+        "device": "",
+        "solo": false
+      },
+      {
+        "section": "Flight",
+        "code": "C4203",
+        "start": "1045",
+        "end": "1221",
+        "land": "1221",
+        "brief": "0900",
+        "formation": "",
+        "crew": [
+          {
+            "last": "ATHERTON",
+            "first": "TIMOTHY",
+            "full": "ATHERTON, TIMOTHY"
+          },
+          {
+            "last": "MILLER",
+            "first": "ZACHARY",
+            "full": "MILLER, ZACHARY"
+          }
+        ],
+        "instructors": [
+          "ATHERTON, TIMOTHY"
+        ],
+        "students": [
+          "MILLER, ZACHARY"
+        ],
+        "page": 1,
+        "line": "3",
+        "raw": "3 \u00b7 B83 (F) 1 \u00b7 0900 \u00b7 1045 \u00b7 1221 \u00b7 Atherton, Timothy# \u00b7 MILLER, ZACHARY# \u00b7 C4203 \u00b7 1.6/0.0 \u00b7 T-6 O/I",
+        "role": "C4203",
+        "remarks": "T-6 O/I",
+        "duration": "1.6/0.0",
+        "device": "",
+        "solo": false
+      },
+      {
+        "section": "Flight",
+        "code": "EP4203",
+        "start": "1300",
+        "end": "1500",
+        "land": "1500",
+        "brief": "1100",
+        "formation": "",
+        "crew": [
+          {
+            "last": "STROM",
+            "first": "COREY",
+            "full": "STROM, COREY"
+          },
+          {
+            "last": "LANE",
+            "first": "JOSHUA",
+            "full": "LANE, JOSHUA"
+          }
+        ],
+        "instructors": [
+          "STROM, COREY"
+        ],
+        "students": [
+          "LANE, JOSHUA"
+        ],
+        "page": 1,
+        "line": "4",
+        "raw": "4 \u00b7 4A \u00b7 1100 \u00b7 1300 \u00b7 1500 \u00b7 Strom, Corey# \u00b7 Lane, Joshua# \u00b7 EP4203 \u00b7 2.0/0.0 \u00b7 T-54 O/I",
+        "role": "EP4203",
+        "remarks": "T-54 O/I",
+        "duration": "2.0/0.0",
+        "device": "",
+        "solo": false
+      },
+      {
+        "section": "Flight",
+        "code": "NAT4202",
+        "start": "1400",
+        "end": "1630",
+        "land": "1630",
+        "brief": "1330",
+        "formation": "",
+        "crew": [
+          {
+            "last": "FRITZ",
+            "first": "JAMES",
+            "full": "FRITZ, JAMES"
+          },
+          {
+            "last": "BROPHY",
+            "first": "JAKE",
+            "full": "BROPHY, JAKE"
+          }
+        ],
+        "instructors": [
+          "FRITZ, JAMES"
+        ],
+        "students": [
+          "BROPHY, JAKE"
+        ],
+        "page": 1,
+        "line": "5",
+        "raw": "5 \u00b7 1B \u00b7 1330 \u00b7 1400 \u00b7 1630 \u00b7 Fritz, James# \u00b7 Brophy, Jake# \u00b7 NAT4202 \u00b7 2.5/0.0 \u00b7 T-54 RTN",
+        "role": "NAT4202",
+        "remarks": "T-54 RTN",
+        "duration": "2.5/0.0",
+        "device": "",
+        "solo": false
+      },
+      {
+        "section": "Flight",
+        "code": "Q4490",
+        "start": "1415",
+        "end": "1551",
+        "land": "1551",
+        "brief": "1230",
+        "formation": "",
+        "crew": [
+          {
+            "last": "MOUNT",
+            "first": "CHRISTOPHER",
+            "full": "MOUNT, CHRISTOPHER"
+          },
+          {
+            "last": "MONTE",
+            "first": "CHRISTOPHER",
+            "full": "MONTE, CHRISTOPHER"
+          }
+        ],
+        "instructors": [
+          "MOUNT, CHRISTOPHER"
+        ],
+        "students": [
+          "MONTE, CHRISTOPHER"
+        ],
+        "page": 1,
+        "line": "6",
+        "raw": "6 \u00b7 B74 (F) 2 \u00b7 1230 \u00b7 1415 \u00b7 1551 \u00b7 Mount, Christopher# \u00b7 Monte, Christopher# \u00b7 Q4490 \u00b7 1.6/0.0 \u00b7 T-6 O/I RTN",
+        "role": "Q4490",
+        "remarks": "T-6 O/I RTN",
+        "duration": "1.6/0.0",
+        "device": "",
+        "solo": false
+      },
+      {
+        "section": "Flight",
+        "code": "C4204",
+        "start": "1445",
+        "end": "1621",
+        "land": "1621",
+        "brief": "1300",
+        "formation": "",
+        "crew": [
+          {
+            "last": "ATHERTON",
+            "first": "TIMOTHY",
+            "full": "ATHERTON, TIMOTHY"
+          },
+          {
+            "last": "MILLER",
+            "first": "ZACHARY",
+            "full": "MILLER, ZACHARY"
+          }
+        ],
+        "instructors": [
+          "ATHERTON, TIMOTHY"
+        ],
+        "students": [
+          "MILLER, ZACHARY"
+        ],
+        "page": 1,
+        "line": "7",
+        "raw": "7 \u00b7 B83 (F) 2 \u00b7 1300 \u00b7 1445 \u00b7 1621 \u00b7 Atherton, Timothy# \u00b7 MILLER, ZACHARY# \u00b7 C4204 \u00b7 1.6/0.0 \u00b7 T-6 O/I RTN",
+        "role": "C4204",
+        "remarks": "T-6 O/I RTN",
+        "duration": "1.6/0.0",
+        "device": "",
+        "solo": false
+      },
+      {
+        "section": "Flight",
+        "code": "EP4204",
+        "start": "1630",
+        "end": "1830",
+        "land": "1830",
+        "brief": "1430",
+        "formation": "",
+        "crew": [
+          {
+            "last": "STROM",
+            "first": "COREY",
+            "full": "STROM, COREY"
+          },
+          {
+            "last": "LANE",
+            "first": "JOSHUA",
+            "full": "LANE, JOSHUA"
+          }
+        ],
+        "instructors": [
+          "STROM, COREY"
+        ],
+        "students": [
+          "LANE, JOSHUA"
+        ],
+        "page": 1,
+        "line": "8",
+        "raw": "8 \u00b7 4B \u00b7 1430 \u00b7 1630 \u00b7 1830 \u00b7 Strom, Corey# \u00b7 Lane, Joshua# \u00b7 EP4204 \u00b7 2.0/0.0 \u00b7 T-54 RTN",
+        "role": "EP4204",
+        "remarks": "T-54 RTN",
+        "duration": "2.0/0.0",
+        "device": "",
+        "solo": false
+      },
+      {
+        "section": "Simulator",
+        "code": "Q3103",
+        "start": "0840",
+        "end": "",
+        "land": "",
+        "brief": "0810",
+        "formation": "",
+        "crew": [
+          {
+            "last": "SCHLESINGER",
+            "first": "DAVID",
+            "full": "SCHLESINGER, DAVID"
+          },
+          {
+            "last": "BETTS",
+            "first": "LOGAN",
+            "full": "BETTS, LOGAN"
+          }
+        ],
+        "instructors": [
+          "SCHLESINGER, DAVID"
+        ],
+        "students": [
+          "BETTS, LOGAN"
+        ],
+        "page": 2,
+        "line": "1",
+        "raw": "1 \u00b7 0810 \u00b7 0840 \u00b7 OFT 4C \u00b7 Schlesinger, David \u00b7 Betts, Logan# \u00b7 Q3103 \u00b7 0.0 \u00b7 1/2",
+        "role": "Q3103",
+        "remarks": "1/2",
+        "duration": "0.0",
+        "device": "",
+        "solo": false
+      },
+      {
+        "section": "Simulator",
+        "code": "Q2104",
+        "start": "0840",
+        "end": "",
+        "land": "",
+        "brief": "0810",
+        "formation": "",
+        "crew": [
+          {
+            "last": "SLOYER",
+            "first": "DAVID",
+            "full": "SLOYER, DAVID"
+          },
+          {
+            "last": "TUCKER",
+            "first": "CAITLIN",
+            "full": "TUCKER, CAITLIN"
+          }
+        ],
+        "instructors": [
+          "SLOYER, DAVID"
+        ],
+        "students": [
+          "TUCKER, CAITLIN"
+        ],
+        "page": 2,
+        "line": "2",
+        "raw": "2 \u00b7 0810 \u00b7 0840 \u00b7 OFT 1C \u00b7 Sloyer, David \u00b7 Tucker, Caitlin \u00b7 Q2104 \u00b7 0.0",
+        "role": "Q2104",
+        "remarks": "",
+        "duration": "0.0",
+        "device": "",
+        "solo": false
+      },
+      {
+        "section": "Simulator",
+        "code": "NAT3103 NAT3103",
+        "start": "1000",
+        "end": "",
+        "land": "",
+        "brief": "0930",
+        "formation": "",
+        "crew": [
+          {
+            "last": "SCHWERDTFEGER",
+            "first": "HENRY",
+            "full": "SCHWERDTFEGER, HENRY"
+          },
+          {
+            "last": "SCHROEDER",
+            "first": "KARL",
+            "full": "SCHROEDER, KARL"
+          },
+          {
+            "last": "LEWIS",
+            "first": "JOHN",
+            "full": "LEWIS, JOHN"
+          }
+        ],
+        "instructors": [
+          "SCHWERDTFEGER, HENRY"
+        ],
+        "students": [
+          "SCHROEDER, KARL",
+          "LEWIS, JOHN"
+        ],
+        "page": 2,
+        "line": "3",
+        "raw": "3 \u00b7 0930 \u00b7 1000 \u00b7 UTD-2 \u00b7 Schwerdtfeger, Henry \u00b7 Schroeder, Karl Lewis, John \u00b7 NAT3103 NAT3103 \u00b7 0.0",
+        "role": "NAT3103 NAT3103",
+        "remarks": "",
+        "duration": "0.0",
+        "device": "",
+        "solo": false
+      },
+      {
+        "section": "Simulator",
+        "code": "Q3201",
+        "start": "1120",
+        "end": "",
+        "land": "",
+        "brief": "1050",
+        "formation": "",
+        "crew": [
+          {
+            "last": "VOLCANSEK",
+            "first": "FREDERICK",
+            "full": "VOLCANSEK, FREDERICK"
+          },
+          {
+            "last": "BETTS",
+            "first": "LOGAN",
+            "full": "BETTS, LOGAN"
+          }
+        ],
+        "instructors": [
+          "VOLCANSEK, FREDERICK"
+        ],
+        "students": [
+          "BETTS, LOGAN"
+        ],
+        "page": 2,
+        "line": "4",
+        "raw": "4 \u00b7 1050 \u00b7 1120 \u00b7 OFT 1C \u00b7 VOLCANSEK, FREDERICK \u00b7 Betts, Logan# Ground Events \u00b7 Q3201 \u00b7 0.0 \u00b7 2/2",
+        "role": "Q3201",
+        "remarks": "2/2",
+        "duration": "0.0",
+        "device": "",
+        "solo": false
+      }
+    ]
+  }
+}
