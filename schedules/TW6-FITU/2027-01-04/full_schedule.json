@@ -5,16 +5,16 @@
     "wing": "TW6",
     "schedule_date": "2027-01-04",
     "source_url": "https://www.cnatra.navy.mil/scheds/TW6/SQ-TW-6%20FITU/!2027-01-04!TW-6%20FITU!Frontpage.pdf",
-    "retrieved_at": "2026-12-30T18:00:46.747250+00:00",
+    "retrieved_at": "2026-12-30T20:00:48.425432+00:00",
     "pages_read": 1,
-    "table_count": 1,
-    "text_record_count": 11,
-    "pdf_sha256": "1f899501749f94477004e8b88e1db3d104c8d7277f4846b180588d7551eca1dc"
+    "table_count": 2,
+    "text_record_count": 15,
+    "pdf_sha256": "9dce1fc5338a797a7c06bd18de61884c2855430bd7335c6bed3cf9caf690f1eb"
   },
   "pages": [
     {
       "page": 1,
-      "text": "CTW-6 FITU\nCDR Daniel L. Pope NAS PENSACOLA, FL\nFITU OIC FITU AOIC\nMonday, 04-Jan-2027\nSUNRISE: 0647 MOONRISE: 0418 % ILLUM: 11% JULIAN DATE: 7004\nSUNSET: 1702 MOONSET: 1420\nTOTAL FLY EVENTS: 0 TOTAL FLY HRS: 0.0 SYL FLY EVENTS: SYL FLY HRS:\nTOTAL SIM EVENTS: 0 TOTAL SIM HRS: 0.0 SYL SIM EVENTS: SYL SIM HRS:\nComments:\n0800-1000 \u2013 BITS/AIM \u2013 MUSTIN BEACH CLUB (SEE VT-10 SCHEDULE)\nNO FLIGHTS, SIMULATORS, OR GROUND EVENTS SCHEDULED"
+      "text": "CTW-6 FITU\nCDR Daniel L. Pope NAS PENSACOLA, FL\nFITU OIC FITU AOIC\nMonday, 04-Jan-2027\nSUNRISE: 0647 MOONRISE: 0418 % ILLUM: 11% JULIAN DATE: 7004\nSUNSET: 1702 MOONSET: 1420\nTOTAL FLY EVENTS: 1 TOTAL FLY HRS: 1.5 SYL FLY EVENTS: SYL FLY HRS:\nTOTAL SIM EVENTS: 0 TOTAL SIM HRS: 0.0 SYL SIM EVENTS: SYL SIM HRS:\nComments:\n0800-1000 \u2013 BITS/AIM \u2013 MUSTIN BEACH CLUB (SEE VT-10 SCHEDULE)\n0800-1600 \u2013 AIRFIELD HOURS\nFlight (Flight Event) Schedule\nBRIEF T/O LAND INSTRUCTOR STUDENT EVENT FLT HRS REMARKS\n1100 1230 1400 LETSON, JACOB LAVALLE, CHRISTIAN T6 IProf 1.5 DD-1801, LETSON FINI\nNo Simulators or Ground Events Scheduled"
     }
   ],
   "tables": [
@@ -36,6 +36,22 @@
           "FITU OIC",
           "",
           "FITU AOIC"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "table_number": 2,
+      "rows": [
+        [
+          "BRIEF",
+          "T/O",
+          "LAND",
+          "INSTRUCTOR",
+          "STUDENT",
+          "EVENT",
+          "FLT HRS",
+          "REMARKS"
         ]
       ]
     }
@@ -74,7 +90,7 @@
     {
       "page": 1,
       "line_number": 7,
-      "text": "TOTAL FLY EVENTS: 0 TOTAL FLY HRS: 0.0 SYL FLY EVENTS: SYL FLY HRS:"
+      "text": "TOTAL FLY EVENTS: 1 TOTAL FLY HRS: 1.5 SYL FLY EVENTS: SYL FLY HRS:"
     },
     {
       "page": 1,
@@ -94,7 +110,27 @@
     {
       "page": 1,
       "line_number": 11,
-      "text": "NO FLIGHTS, SIMULATORS, OR GROUND EVENTS SCHEDULED"
+      "text": "0800-1600 \u2013 AIRFIELD HOURS"
+    },
+    {
+      "page": 1,
+      "line_number": 12,
+      "text": "Flight (Flight Event) Schedule"
+    },
+    {
+      "page": 1,
+      "line_number": 13,
+      "text": "BRIEF T/O LAND INSTRUCTOR STUDENT EVENT FLT HRS REMARKS"
+    },
+    {
+      "page": 1,
+      "line_number": 14,
+      "text": "1100 1230 1400 LETSON, JACOB LAVALLE, CHRISTIAN T6 IProf 1.5 DD-1801, LETSON FINI"
+    },
+    {
+      "page": 1,
+      "line_number": 15,
+      "text": "No Simulators or Ground Events Scheduled"
     }
   ],
   "assignments": {
@@ -103,6 +139,42 @@
     "complete": true,
     "unreadable": false,
     "uncertain": "",
-    "events": []
+    "events": [
+      {
+        "section": "Flight",
+        "code": "T6 IProf",
+        "start": "1230",
+        "end": "1400",
+        "land": "1400",
+        "brief": "1100",
+        "formation": "",
+        "crew": [
+          {
+            "last": "LETSON",
+            "first": "JACOB",
+            "full": "LETSON, JACOB"
+          },
+          {
+            "last": "LAVALLE",
+            "first": "CHRISTIAN",
+            "full": "LAVALLE, CHRISTIAN"
+          }
+        ],
+        "instructors": [
+          "LETSON, JACOB"
+        ],
+        "students": [
+          "LAVALLE, CHRISTIAN"
+        ],
+        "page": 1,
+        "line": "",
+        "raw": "1100 No Simulators \u00b7 1230 or \u00b7 1400 Ground \u00b7 LETSON, JACOB Events Scheduled \u00b7 LAVALLE, CHRISTIAN \u00b7 T6 IProf \u00b7 1.5 \u00b7 DD-1801, LETSON FINI",
+        "role": "T6 IProf",
+        "remarks": "DD-1801, LETSON FINI",
+        "duration": "1.5",
+        "device": "",
+        "solo": false
+      }
+    ]
   }
 }
